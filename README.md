@@ -113,15 +113,15 @@ I'm a **Data & Business Analyst** who specialises in **AI automation and process
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Devenzz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devenzz&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Devenzz&theme=tokyonight" alt="GitHub stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Devenzz&theme=tokyonight" alt="Top languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Devenzz&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Devenzz&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
+<p align="center"><img src="https://ghchart.rshah.org/2dd4bf/Devenzz" width="100%" alt="Contribution chart" /></p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Devenzz&label=Profile%20views&color=2dd4bf&style=flat" alt="Profile views" />
