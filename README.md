@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0f766e,50:6d28d9,100:c026d3&text=Devendra%20Gangurde&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Data%20%26%20Business%20Analyst%20%E2%80%A2%20AI%20%26%20Process%20Automation&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Devendra Gangurde" />
+<img src="./banner.svg" width="100%" alt="Devendra Gangurde" />
 
 <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=900&color=2DD4BF&center=true&vCenter=true&width=620&lines=I+automate+repetitive+work+with+AI;Python+%E2%80%A2+SQL+%E2%80%A2+Power+BI+%E2%80%A2+Generative+AI;Turning+raw+data+into+decisions;Ask+BLOO%2C+my+AI+assistant%2C+anything+about+me" alt="Typing intro" /></a>
@@ -127,4 +127,4 @@ I'm a **Data & Business Analyst** who specialises in **AI automation and process
   <img src="https://komarev.com/ghpvc/?username=Devenzz&label=Profile%20views&color=2dd4bf&style=flat" alt="Profile views" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:c026d3,50:6d28d9,100:0f766e&section=footer" width="100%" />
+<img src="./footer.svg" width="100%" alt="" />

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f766e"/><stop offset=".5" stop-color="#6d28d9"/><stop offset="1" stop-color="#c026d3"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#g)" d="M0 0H1200V170C1050 220 900 140 750 170C600 200 450 230 300 190C180 160 80 200 0 185Z">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 0H1200V170C1050 220 900 140 750 170C600 200 450 230 300 190C180 160 80 200 0 185Z;M0 0H1200V185C1050 150 900 210 750 185C600 160 450 195 300 170C180 150 80 180 0 170Z;M0 0H1200V170C1050 220 900 140 750 170C600 200 450 230 300 190C180 160 80 200 0 185Z"/>
+  </path>
+  <text x="600" y="92" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#fff">Devendra Gangurde</text>
+  <text x="600" y="132" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#ffffff" fill-opacity=".85">Data &amp; Business Analyst • AI &amp; Process Automation</text>
+</svg>
